@@ -1,0 +1,7 @@
+1. Decimal to binary for 45 without bin(): use // 2 and % 2 step by step, one line per step (six steps for 45), print each remainder, then write the binary number by reading the remainders from the last to the first. Repeat for one number of your choice between 100 and 255 (eight steps).
+
+2 Check both answers with bin().
+
+3 Binary to decimal by place values: for 0b101101, multiply each bit by its power of 2 (2 ** 5 down to 2 ** 0) and add them up with arithmetic operators. Check with int("101101", 2) or by printing 0b101101.
+
+4 Octal and hexadecimal: print oct() and hex() of your two numbers, and print 0o55 and 0x2D. Explain in a markdown cell why they all equal 45.

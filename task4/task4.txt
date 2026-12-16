@@ -1,0 +1,13 @@
+1 Variables for three items: price and quantity of each (for example notebooks, pens, a bag). Compute and print each line total and the grand total.
+
+2 A 10 percent discount on the grand total using * and /, and the amount to pay.
+
+3 Packing with // and %: 50 pens packed in boxes of 12. Print how many full boxes and how many pens are left over.
+
+4 Powers with **: savings of 1000 rupees growing 10 percent a year for 3 years: 1000 * (1 + 0.10) ** 3.
+
+5 Precedence: print 10 + 5 * 2 and (10 + 5) * 2 and explain the difference (BODMAS).
+
+6 A running total with +=, and one update with *= (for example doubling a quantity). Print the value after each step.
+
+7 One edge case from class in a markdown cell: what -7 // 2 and -7 % 2 give, and why.

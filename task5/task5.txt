@@ -1,0 +1,11 @@
+1. Comparison: age = 25, then print age >= 18, age == 30, age != 30, and the chained comparison 18 &lt;= age &lt;= 60.
+
+2. String comparison: print "apple" &lt; "banana" and "Zebra" &lt; "apple", and explain the result using ord() of the first letters.
+
+3. Logical: print True and False, True or False, not True; then print "" or "guest" and 0 and 5, and explain short-circuit evaluation.
+
+4. Bitwise with a = 12 and b = 10: print bin(a), bin(b), then a & b, a | b, a ^ b, ~a, a &lt;&lt; 2, a >> 2, and explain each result using the binary digits.
+
+5. Identity: x = 1000, y = x, print x is y; then explain the difference between is and == in a markdown cell.
+
+6. Membership: print "py" in "python", "java" in "python", and "a" not in "sky".

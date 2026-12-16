@@ -1,0 +1,10 @@
+1. One variable of each type: int, float, bool, str, complex and None. Print each value with type() next to it.
+
+2.Conversions: int(7.9) and int(-7.9) (show the truncation), float(5), int("42"), float("3.5"), str(100) + "1". Explain each result in a markdown cell.
+
+3.A complex number such as 3 + 4j: print its type, and explain in a markdown cell why int() cannot convert it (you may show the error message).
+
+4.ord() and chr(): print ord("A"), ord("a"), chr(66), chr(98), and the ASCII codes of the first letter of your first name and surname.
+
+5.Truthiness: print bool(0), bool(1), bool(""), bool("hello"), bool(None) and explain the pattern.
+
