@@ -1,0 +1,18 @@
+1. A project folder made with uv (uv init), a .venv virtual environment, and ipykernel added (uv add ipykernel). Show these commands and the pyproject.toml in VS Code.
+
+2 A notebook (.ipynb) using your .venv as the kernel.
+
+3 Cell 1: print three lines using single quotes, double quotes and a triple-quoted multi-line string.
+
+4 Cell 2: variables a = 10 and b = 20 and print their sum, difference and product.
+
+5 Cell 3: x = 3, y = x, print id(x) and id(y) and explain why they match; then set y = 2, print id(y) again and explain why it changed.
+
+6 Cell 4: three good variable names in snake_case, one constant in ALL_CAPS, and (as a comment) two names that are not allowed, with the reason (for example a name that starts with a digit).
+
+
+# uv init --python 3.12 my-project
+# uv add pandas
+# source .venv/bin/activate
+# uv add ipykernel
+# python -m ipykernel install --user --name=myenv --display-name="Python (Task1)"
